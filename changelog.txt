@@ -1,3 +1,6 @@
+Version 2.0.4 (2026-12-10)
+- Now lists Starsector 0.98.5a-RC10 as its game version.
+
 Version 2.0.3 (2026-11-19)
 - Unthemed Weapons Collection's refit stats (the ship's own numbers next to a weapon's, like 500 (725)) show again on weapons with the Mod line, such as vanilla weapons. The line hid them.
 
